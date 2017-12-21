@@ -32,6 +32,5 @@ func _ready():
   var arrayFloatPerlin = noise.getPerlinFractalSet(0, 0, 0, 16, 16, 16)
   print(arrayFloatPerlin)
   
-```## warning
-If you are having problems compiling or getting errors while using the library in Godot, try commenting the line **#define FN_COMPILE_AVX2** in the file **FastNoiseSIMD.h** which is inside the **FastNoiseSIMD** directory in the **gdfastnoisesimd** module (Probably already be commented out by default).
+```
 
